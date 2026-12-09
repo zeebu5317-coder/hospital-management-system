@@ -15,3 +15,9 @@ Technologies
 Version
 1.0
 </CodeBlock>
+
+## Patient Management Module
+
+- Patient registration
+- Patient records
+- Patient information management
