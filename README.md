@@ -15,3 +15,9 @@ Technologies
 Version
 1.0
 </CodeBlock>
+
+## Doctor Management Module
+
+- Doctor registration
+- Doctor details
+- Doctor information management
