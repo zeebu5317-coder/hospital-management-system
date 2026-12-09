@@ -26,3 +26,9 @@ Version
 - Patient registration
 - Patient records
 - Patient information management
+
+## Doctor Management Module
+
+- Doctor registration
+- Doctor details
+- Doctor information management
