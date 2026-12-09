@@ -15,3 +15,8 @@ Technologies
 Version
 1.0
 </CodeBlock>
+## Appointment Management Module
+
+- Appointment booking
+- Appointment scheduling
+- Appointment details
