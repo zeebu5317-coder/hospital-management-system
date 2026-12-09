@@ -20,3 +20,9 @@ Version
 - Appointment booking
 - Appointment scheduling
 - Appointment details
+
+## Patient Management Module
+
+- Patient registration
+- Patient records
+- Patient information management
